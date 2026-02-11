@@ -1,3 +1,5 @@
+import ball_game.Game;
+
 void main() {
-    System.out.println("Hello world");
+    var game = new Game();
 }
